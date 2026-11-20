@@ -49,5 +49,5 @@ clis/
 
 .mono
 .fake
-config.bat
 node_modules
+config.bat
